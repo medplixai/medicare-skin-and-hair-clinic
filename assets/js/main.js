@@ -155,7 +155,7 @@
   const DOC_PHOTOS = [
     ["Nagaraju", "nagaraju"], ["Meghana", "meghana"], ["Sruthi", "shruti"],
     ["Satvika", "satvika"], ["Sowmya", "soumya"], ["Divija", "sai-divija"],
-    ["Akhila", "akhila"], ["Deepthi", "sai-deepthi"], ["Sudheer", "sudheer-kumar"],
+    ["Nazeema", "nazeema"], ["Deepthi", "sai-deepthi"], ["Sudheer", "sudheer-kumar"],
     ["Aditya", "aditya"], ["Ananya", "ananya"]
   ];
   $$(".doctor, .medic").forEach(card => {

@@ -263,7 +263,7 @@ window.MEDICARE_BRANCHES = [
     phones: ["9988367779"],
     whatsapp: "919988367779",
     clinicPhoto: "assets/img/branches/tadepalligudem.jpg",
-    doctor: { name: "డా. అఖిల", quals: "MBBS, MD, DVL", initial: "అ", photo: "assets/img/doctors/akhila.jpg", reg: "111274" }
+    doctor: { name: "డా. నజీమా", quals: "MBBS, MD, DVL", initial: "న", photo: "assets/img/doctors/nazeema.jpg" }
   },
   {
     town: "ఒంగోలు", slug: "ongole", mapsName: "Ongole", pin: "523003", hq: false,
